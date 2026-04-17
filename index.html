@@ -3,16 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>দীপাঞ্জন</title>
-    <style>
-        /* অ্যান্ড্রয়েডের ডিফল্ট রোবোটো ফন্ট */
-        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+    <meta name="theme-color" content="#1C1B1F">
+    <meta name="description" content="দীপাঞ্জন - ব্যক্তিগত ওয়েবসাইট">
+    
+    <meta property="og:title" content="দীপাঞ্জন">
+    <meta property="og:description" content="ম্যাটেরিয়াল ৩ ডিজাইনে তৈরি একটি সাধারণ ওয়েবসাইট">
+    <meta property="og:type" content="website">
 
+    <title>দীপাঞ্জন</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
         :root {
-            /* Material 3 Dark Theme Colors */
+            /* Material 3 Dark Palette (টোনালিটি অনুযায়ী) */
             --md-sys-color-background: #1C1B1F;
-            --md-sys-color-surface-variant: #49454F;
+            --md-sys-color-on-background: #E6E1E5;
+            --md-sys-color-surface: #25232A;
+            --md-sys-color-primary-container: #4F378B;
             --md-sys-color-on-primary-container: #EADDFF;
+            --md-sys-color-outline: #938F99;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
         }
 
         body {
@@ -23,45 +40,68 @@
             align-items: center;
             min-height: 100vh;
             background-color: var(--md-sys-color-background);
-            font-family: 'Roboto', sans-serif;
-            /* মোবাইল স্ক্রিনে ওভারফ্লো আটকানোর জন্য */
-            overflow: hidden; 
+            color: var(--md-sys-color-on-background);
+            font-family: 'Hind Siliguri', 'Roboto', sans-serif;
+            overflow: hidden;
+        }
+
+        /* মেইন কার্ড ডিজাইন */
+        .m3-container {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         .m3-card {
-            background-color: var(--md-sys-color-surface-variant);
-            padding: 40px 80px;
-            /* Material 3 লার্জ কম্পোনেন্টের স্ট্যান্ডার্ড রেডিয়াস */
-            border-radius: 28px; 
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
-            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease;
-            cursor: pointer;
-            /* মোবাইলে টেক্সট সিলেক্ট হওয়া বন্ধ করতে */
-            user-select: none; 
-            -webkit-tap-highlight-color: transparent;
+            background-color: var(--md-sys-color-surface);
+            padding: 56px 64px;
+            border-radius: 28px; /* M3 Extra Large Shape */
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2), 0 1px 2px rgba(0,0,0,0.4);
+            transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+            border: 1px solid rgba(147, 143, 153, 0.1);
+            text-align: center;
         }
 
-        /* অ্যান্ড্রয়েড অ্যাপের মতো টাচ বা ক্লিক ইফেক্ট */
+        /* ইন্টারেক্টিভ এলিমেন্ট */
+        .m3-card:hover {
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            background-color: #2b2930;
+        }
+
         .m3-card:active {
-            transform: scale(0.96);
-            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+            transform: scale(0.98);
+            background-color: var(--md-sys-color-primary-container);
         }
 
         h1 {
             margin: 0;
-            font-size: 3rem;
-            font-weight: 500;
+            font-size: 4rem;
+            font-weight: 600;
             color: var(--md-sys-color-on-primary-container);
-            letter-spacing: 1px;
-            text-align: center;
+            letter-spacing: -0.5px;
+        }
+
+        /* ছোট স্ক্রিনের জন্য অপ্টিমাইজেশন */
+        @media (max-width: 600px) {
+            .m3-card {
+                padding: 40px 48px;
+                border-radius: 24px;
+                width: 85vw;
+            }
+            h1 {
+                font-size: 2.8rem;
+            }
         }
     </style>
 </head>
 <body>
 
-    <div class="m3-card">
-        <h1>দীপাঞ্জন</h1>
-    </div>
+    <main class="m3-container">
+        <div class="m3-card">
+            <h1>দীপাঞ্জন</h1>
+        </div>
+    </main>
 
 </body>
 </html>
