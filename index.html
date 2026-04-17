@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দীপাঞ্জন</title>
+    <style>
+        /* অ্যান্ড্রয়েডের ডিফল্ট রোবোটো ফন্ট */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+        :root {
+            /* Material 3 Dark Theme Colors */
+            --md-sys-color-background: #1C1B1F;
+            --md-sys-color-surface-variant: #49454F;
+            --md-sys-color-on-primary-container: #EADDFF;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: var(--md-sys-color-background);
+            font-family: 'Roboto', sans-serif;
+            /* মোবাইল স্ক্রিনে ওভারফ্লো আটকানোর জন্য */
+            overflow: hidden; 
+        }
+
+        .m3-card {
+            background-color: var(--md-sys-color-surface-variant);
+            padding: 40px 80px;
+            /* Material 3 লার্জ কম্পোনেন্টের স্ট্যান্ডার্ড রেডিয়াস */
+            border-radius: 28px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease;
+            cursor: pointer;
+            /* মোবাইলে টেক্সট সিলেক্ট হওয়া বন্ধ করতে */
+            user-select: none; 
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* অ্যান্ড্রয়েড অ্যাপের মতো টাচ বা ক্লিক ইফেক্ট */
+        .m3-card:active {
+            transform: scale(0.96);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 3rem;
+            font-weight: 500;
+            color: var(--md-sys-color-on-primary-container);
+            letter-spacing: 1px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="m3-card">
+        <h1>দীপাঞ্জন</h1>
+    </div>
+
+</body>
+</html>
